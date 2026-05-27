@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "CPU",
+    "precio": 850000,
+    "stock": 5,
+    "imagen": ""
+  },
+  {
+    "id": 2,
+    "nombre": "Monitor",
+    "precio": 350000,
+    "stock": 10,
+    "imagen": ""
+  },
+  {
+    "id": 3,
+    "nombre": "Disco Externo",
+    "precio": 200000,
+    "stock": 7,
+    "imagen": ""
+  }
+]

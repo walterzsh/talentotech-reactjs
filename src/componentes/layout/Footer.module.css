@@ -1,0 +1,23 @@
+.footer {
+  background-color: #111;
+  color: white;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.empresa {
+  margin-bottom: 2rem;
+}
+
+.cardsContainer {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #222;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 220px;
+}
